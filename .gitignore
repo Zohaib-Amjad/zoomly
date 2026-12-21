@@ -1,0 +1,8 @@
+node_modules/
+.next/
+out/
+dist-preview/
+dist-preview-build/
+.env*
+*.tsbuildinfo
+next-env.d.ts

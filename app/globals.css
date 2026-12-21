@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Unbounded:wght@500;600;700&display=swap');
+@import 'tailwindcss';
+
+@theme {
+  --color-ink: #0f1a14;
+  --color-muted: #5a6a61;
+  --color-line: #e5ebe7;
+  --color-soft: #f4f8f5;
+  --color-brand: #0b5d3b;
+  --color-brand-2: #0e7a4d;
+  --color-brand-soft: #e6f2eb;
+  --color-brand-mist: #9cc9b2;
+  --color-on-brand: #d8ece1;
+  --color-err: #c4302b;
+  --color-err-soft: #fdecea;
+  --color-warn: #b86b00;
+  --color-warn-soft: #fff4e2;
+  --color-note: #2f6aa8;
+  --font-head: 'Unbounded', system-ui, sans-serif;
+  --font-body: 'Outfit', system-ui, sans-serif;
+}
+
+@layer base {
+  :root { color-scheme: light; }
+  * { min-width: 0; }
+  html, body { background: #fff; }
+  body { color: var(--color-ink); font: 16px/1.55 var(--font-body); overflow-x: clip; }
+  h1, h2, h3 { font-family: var(--font-head); line-height: 1.1; margin: 0 0 .4em; letter-spacing: -.01em; }
+  h1 { font-size: clamp(26px, 3.6vw, 40px); font-weight: 700; }
+  h2 { font-size: clamp(18px, 2vw, 22px); font-weight: 600; }
+  h3 { font-size: 16px; font-weight: 600; }
+  a { color: var(--color-brand); }
+  button, input, select, textarea { font: inherit; font-size: 16px; }
+  :focus-visible { outline: 3px solid var(--color-brand-2); outline-offset: 2px; }
+  table { width: 100%; border-collapse: collapse; font-size: 15px; }
+  th, td { text-align: left; padding: 10px; border-bottom: 1px solid var(--color-line); vertical-align: top; }
+  th { font-size: 13px; color: var(--color-muted); font-weight: 600; white-space: nowrap; }
+  input[type=radio], input[type=checkbox] { width: 18px; height: 18px; accent-color: var(--color-brand); }
+  @media (max-width: 600px) { table { font-size: 14px; } }
+  @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+}
+
+@utility num { text-align: right; font-variant-numeric: tabular-nums; }
