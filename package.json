@@ -8,12 +8,12 @@
     "node": "22.x"
   },
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start -p ${PORT:-3000}",
+    "dev": "node init && next dev",
+    "build": "node init && next build",
+    "start": "node init && next start -p ${PORT:-3000}",
     "typecheck": "tsc --noEmit",
     "test": "node --test test/*.test.ts",
-    "build:preview": "node scripts/build-preview.mjs"
+    "build:preview": "node init && node scripts/build-preview.mjs"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "1.22.0",

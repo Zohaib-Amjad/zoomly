@@ -3,6 +3,6 @@ node_modules/
 out/
 dist-preview/
 dist-preview-build/
-.env*
 *.tsbuildinfo
 next-env.d.ts
+config.bat
